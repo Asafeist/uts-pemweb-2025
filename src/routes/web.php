@@ -18,6 +18,7 @@ Livewire::setScriptRoute(function ($handle) {
 /*
 / END
 */
-Route::get('/', function () {
-    return view('welcome');
+Route::get('/homepage', function () {
+    return view('pages/homepage');
 });
+
